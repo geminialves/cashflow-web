@@ -1,0 +1,178 @@
+{
+  "transactions": [
+    {
+      "id": "1",
+      "description": "Salário Mensal",
+      "amount": 5000,
+      "date": "2025-03-01",
+      "categoryId": "5",
+      "type": "INCOME",
+      "paid": true
+    },
+    {
+      "id": "2",
+      "description": "Aluguel",
+      "amount": 1500,
+      "date": "2025-03-05",
+      "categoryId": "2",
+      "type": "EXPENSE",
+      "paid": true
+    },
+    {
+      "id": "3",
+      "description": "Supermercado",
+      "amount": 450,
+      "date": "2025-03-07",
+      "categoryId": "1",
+      "type": "EXPENSE",
+      "paid": true
+    },
+    {
+      "id": "4",
+      "description": "Combustível",
+      "amount": 200,
+      "date": "2025-03-10",
+      "categoryId": "3",
+      "type": "EXPENSE",
+      "paid": true
+    },
+    {
+      "id": "5",
+      "description": "Internet",
+      "amount": 100,
+      "date": "2025-03-12",
+      "categoryId": "2",
+      "type": "EXPENSE",
+      "paid": true
+    },
+    {
+      "id": "6",
+      "description": "Jantar fora",
+      "amount": 120,
+      "date": "2025-03-15",
+      "categoryId": "4",
+      "type": "EXPENSE",
+      "paid": false
+    }
+  ],
+  "categories": [
+    {
+      "id": "1",
+      "name": "Alimentação",
+      "type": "EXPENSE",
+      "color": "#f87171"
+    },
+    {
+      "id": "2",
+      "name": "Moradia",
+      "type": "EXPENSE",
+      "color": "#60a5fa"
+    },
+    {
+      "id": "3",
+      "name": "Transporte",
+      "type": "EXPENSE",
+      "color": "#fbbf24"
+    },
+    {
+      "id": "4",
+      "name": "Lazer",
+      "type": "EXPENSE",
+      "color": "#4ade80"
+    },
+    {
+      "id": "5",
+      "name": "Salário",
+      "type": "INCOME",
+      "color": "#34d399"
+    }
+  ],
+  "budgets": [
+    {
+      "id": "b1",
+      "categoryId": "1",
+      "amount": 800,
+      "spent": 450,
+      "period": "2025-03"
+    },
+    {
+      "id": "b2",
+      "categoryId": "2",
+      "amount": 1800,
+      "spent": 1600,
+      "period": "2025-03"
+    },
+    {
+      "id": "b3",
+      "categoryId": "3",
+      "amount": 300,
+      "spent": 200,
+      "period": "2025-03"
+    },
+    {
+      "id": "b4",
+      "categoryId": "4",
+      "amount": 200,
+      "spent": 120,
+      "period": "2025-03"
+    }
+  ],
+  "creditCards": [
+    {
+      "id": "card1",
+      "name": "Nubank",
+      "limit": 5000,
+      "closingDay": 5,
+      "dueDay": 12
+    },
+    {
+      "id": "card2",
+      "name": "Inter Platinum",
+      "limit": 12000,
+      "closingDay": 18,
+      "dueDay": 25
+    }
+  ],
+  "goals": [
+    {
+      "id": "g1",
+      "name": "Reserva de Emergência",
+      "targetAmount": 15000,
+      "currentAmount": 8500,
+      "deadline": "2025-12-31"
+    },
+    {
+      "id": "g2",
+      "name": "Viagem Europa",
+      "targetAmount": 20000,
+      "currentAmount": 4200,
+      "deadline": "2026-06-30"
+    }
+  ],
+  "investments": [
+    {
+      "id": "i1",
+      "name": "Tesouro Selic 2027",
+      "type": "Renda Fixa",
+      "amount": 5400,
+      "return": 11.75,
+      "color": "#60a5fa"
+    },
+    {
+      "id": "i2",
+      "name": "CDB Banco Inter",
+      "type": "Renda Fixa",
+      "amount": 3100,
+      "return": 10.5,
+      "color": "#3b82f6"
+    },
+    {
+      "id": "i3",
+      "name": "WEGE3",
+      "type": "Renda Variável",
+      "amount": 2100,
+      "return": 15.2,
+      "color": "#4ade80"
+    }
+  ]
+}
